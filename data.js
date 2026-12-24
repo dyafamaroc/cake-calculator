@@ -143,6 +143,7 @@ const I18N = {
   tProOr:['ولا','or'],
   tWaitlist:['سجل فقائمة الانتظار','Join the waitlist'],
   tProNote:['مازال ماشي متاح — سجل وكنخبرك ملي يحل','Not available yet — sign up and I will tell you when it opens'],
+  tProPrivacy:['الإيميل غير باش نعلموك ملي يحل Pro','Your email is only so I can tell you when Pro opens'],
   tCopied:['تنسخ النص','Copied'],
   tTotal:['الإجمالي','Total'],
   tThanks:['شكرا على الثقة','Thank you'],

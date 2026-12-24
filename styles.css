@@ -195,6 +195,7 @@ input.plain:focus,select.plain:focus,textarea.plain:focus{outline:2px solid var(
 .pro-or{font-size:.8rem}
 a.btn{text-decoration:none;text-align:center}
 .pro-note{margin:8px 0 0;font-size:.74rem;color:var(--muted);text-align:center;line-height:1.45}
+.pro-privacy{margin-top:4px;font-size:.7rem}
 
 /* sheets */
 .sheet-backdrop{position:fixed;inset:0;background:rgba(40,25,20,.42);z-index:40}
