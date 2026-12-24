@@ -31,6 +31,7 @@ h1,h2{margin:0;font-size:1rem;font-weight:700}
   background:rgba(252,242,238,.93); backdrop-filter:blur(10px);
   border-bottom:1px solid #F3E3DB;
 }
+.topbar{padding-inline:max(14px,calc((100vw - 520px)/2))}
 .brand{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
 .logo{width:24px;height:24px;color:var(--rose);flex:0 0 auto}
 .topbar h1{font-size:1.02rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -173,6 +174,7 @@ input.plain:focus,select.plain:focus,textarea.plain:focus{outline:2px solid var(
   background:#FFFCFA;border-top:1px solid #F2E1DA;
   box-shadow:0 -8px 26px rgba(122,72,52,.08);
 }
+.bottombar{padding-inline:max(12px,calc((100vw - 520px)/2))}
 .bb-cell{display:flex;flex-direction:column;line-height:1.25;min-width:0;flex:1 1 0}
 .bb-cell span{font-size:.68rem;color:var(--muted)}
 .bb-cell strong{font-size:.92rem;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
