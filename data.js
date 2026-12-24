@@ -72,7 +72,9 @@ const SAMPLE = [
 ];
 
 const I18N = {
-  appTitle:['حاسبة ثمن الكيك','Cake price calculator'],
+  appTitle:['CakePrice','CakePrice'],
+  appSub:['حاسبة ثمن الكيك','Cake price calculator'],
+  docTitle:['CakePrice — حاسبة ثمن الكيك','CakePrice — cake price calculator'],
   tagline:['حسبي التكلفة الحقيقية، والربح، والثمن اللي كتوصي بيه.','Work out the real cost, your profit and the price to quote.'],
   tIngredients:['المكونات','Ingredients'],
   tEmptyIng:['مازال ما زدتي حتى مكوّن.','No ingredients yet.'],

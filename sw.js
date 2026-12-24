@@ -1,5 +1,5 @@
 /* Offline-first, but checks for a newer file in the background so updates arrive on the next visit. */
-const CACHE = 'cakecalc-cairo-2';
+const CACHE = 'cakecalc-cakeprice-1';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   './icon.svg',
   './icon-192.png',
   './icon-512.png',
+  './apple-touch-icon.png',
   './fonts.css',
   './cairo-arabic-400.woff2',
   './cairo-latin-400.woff2'

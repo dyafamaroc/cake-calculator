@@ -115,7 +115,7 @@ function applyI18n(){
   $('#qBakery').placeholder=state.lang==='ar'?'مثال: حلويات أمينة':'e.g. Amine Pastry';
   $('#qCakeName').placeholder=state.lang==='ar'?'كيكة شوكولا':'Chocolate cake';
   $('#cPriceUnit').textContent=L(CUR_LABEL[state.currency])+'/'+(state.lang==='ar'?'كغ':'kg');
-  document.title=t('appTitle');
+  document.title=t('docTitle');
 }
 
 /* ---------- render ---------- */

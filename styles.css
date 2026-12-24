@@ -33,8 +33,10 @@ h1,h2{margin:0;font-size:1rem;font-weight:700}
 }
 .topbar{padding-inline:max(14px,calc((100vw - 520px)/2))}
 .brand{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
-.logo{width:24px;height:24px;color:var(--rose);flex:0 0 auto}
-.topbar h1{font-size:1.02rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo{width:26px;height:26px;color:var(--rose);flex:0 0 auto}
+.brand-txt{display:flex;flex-direction:column;justify-content:center;min-width:0;line-height:1.1}
+.topbar h1{font-size:1.08rem;font-weight:800;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;unicode-bidi:isolate;color:var(--ink)}
+.brand-sub{font-size:.7rem;font-weight:600;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
 .top-actions{display:flex;gap:6px;flex:0 0 auto}
 .pill{
   min-height:40px;min-width:48px;padding:0 14px;border-radius:999px;
