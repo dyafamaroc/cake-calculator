@@ -416,6 +416,15 @@ $('#btnQuote').addEventListener('click',openQuote);
 $('#qBack').addEventListener('click',closeQuote);
 $('#qPrint').addEventListener('click',function(){ window.print(); });
 $('#btnPrint2').addEventListener('click',function(){ window.print(); });
+$('#btnShare').addEventListener('click',function(){
+  var txt=quoteText();
+  var title=(state.quote.bakery||'')+' '+t('docTitle');
+  if(navigator.share){
+    navigator.share({title:title.trim(), text:txt}).catch(function(){});
+  } else {
+    window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank');
+  }
+});
 $('#btnCopy').addEventListener('click',function(){
   var txt=quoteText();
   function done(){ toast(t('tCopied')); }

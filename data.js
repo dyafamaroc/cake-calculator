@@ -133,6 +133,7 @@ const I18N = {
   tNote:['ملاحظة (اختياري)','Note (optional)'],
   tPrint:['طبع / PDF','Print / PDF'],
   tCopy:['نسخ النص','Copy text'],
+  tShare:['شارك الثمن','Share price'],
   tCopied:['تنسخ النص','Copied'],
   tTotal:['الإجمالي','Total'],
   tThanks:['شكرا على الثقة','Thank you'],
