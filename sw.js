@@ -1,5 +1,5 @@
 /* Offline-first, but checks for a newer file in the background so updates arrive on the next visit. */
-const CACHE = 'cakecalc-cairo-1';
+const CACHE = 'cakecalc-cairo-2';
 const ASSETS = [
   './',
   './index.html',

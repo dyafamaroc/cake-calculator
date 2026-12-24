@@ -170,7 +170,7 @@ input.plain:focus,select.plain:focus,textarea.plain:focus{outline:2px solid var(
   position:fixed;inset-inline:0;bottom:0;z-index:30;
   display:flex;align-items:center;gap:10px;
   padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-  background:rgba(255,251,249,.97);border-top:1px solid #F2E1DA;
+  background:#FFFCFA;border-top:1px solid #F2E1DA;
   box-shadow:0 -8px 26px rgba(122,72,52,.08);
 }
 .bb-cell{display:flex;flex-direction:column;line-height:1.25;min-width:0;flex:1 1 0}
