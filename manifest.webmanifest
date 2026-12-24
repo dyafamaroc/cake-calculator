@@ -1,7 +1,7 @@
 {
-  "name": "حاسبة ثمن الكيك",
-  "short_name": "ثمن الكيك",
-  "description": "حسبي التكلفة الحقيقية والربح ديال الكيكة، وصايب ثمن جاهز للواتساب.",
+  "name": "CakePrice — حاسبة ثمن الكيك",
+  "short_name": "CakePrice",
+  "description": "CakePrice — حسبي التكلفة الحقيقية والربح ديال الكيكة، وصايب ثمن جاهز للواتساب.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
@@ -9,8 +9,10 @@
   "display": "standalone",
   "background_color": "#FAF4EE",
   "theme_color": "#A24A60",
+  "id": "./",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
   ]
 }
